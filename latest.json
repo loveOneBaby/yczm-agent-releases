@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "version": "0.3.31",
-  "build": 46,
-  "downloadURL": "https://github.com/loveOneBaby/yczm-agent-releases/releases/download/v0.3.31/yczm-agent-macos-arm64.zip",
-  "sha256": "670502d8766b704ff9bcf6712ba3c2065d858e89bc2b2cf7babd76c366da17df",
-  "sizeBytes": 14648577,
+  "version": "0.3.32",
+  "build": 47,
+  "downloadURL": "https://github.com/loveOneBaby/yczm-agent-releases/releases/download/v0.3.32/yczm-agent-macos-arm64.zip",
+  "sha256": "7995fe1a46fc5b266d571cbfcbf2d5dbac156a00634d69ed910b11335833c6f6",
+  "sizeBytes": 14648961,
   "minimumOS": "14.0",
-  "releaseNotes": "YCZM Agent 0.3.31"
+  "releaseNotes": "YCZM Agent 0.3.32"
 }
